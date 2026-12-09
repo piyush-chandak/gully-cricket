@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://piyush-chandak.github.io/gully-cricket/sitemap.xml
