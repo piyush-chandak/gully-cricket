@@ -1,0 +1,19 @@
+{
+  "name": "Gully Cricket",
+  "short_name": "Gully Cricket",
+  "description": "Gully cricket scorecard with live P2P score sharing.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#c8f169",
+  "background_color": "#f5e8d0",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+# Gully Cricket — Live Street & Box Cricket Scorecard
+
+> A simple, mobile-friendly scorecard app for street, turf, and box cricket matches. Score every ball with one tap and share live match updates with friends using a QR code.
+
+## Overview
+Gully Cricket is made for quick, hassle-free scoring on your phone with no sign-up or account needed. All your matches, player lists, and past scorecards stay saved right on your device, and you can broadcast live scores directly to friends' phones during a match.
+
+## Key Features
+- **One-Tap Scoring**: Record runs (`0, 1, 2, 3, 4, 6`), wickets, wides, no balls, byes, and leg byes in a single tap, with instant undo and quick ball editing.
+- **Street & Box Cricket Rules**: Set custom overs, Wide/No Ball run values, Free Hit, Last Man Batting, Common Player (plays for both teams), Baby Over, Retire Hurt, and Super Over tie-breakers.
+- **Live Score Sharing & Scorer Handoff**: Create a live match room and share the QR code or link so up to 5 friends can follow every ball live. You can also hand over scoring control to any connected viewer.
+- **Full Scorecard & Charts**: Automatic target chase calculations, live batting partnership counter, over-by-over timeline, Run Worm comparison chart, and WhatsApp-ready match summaries.
+- **Works Offline**: Install it on your Android or iPhone home screen and keep scoring even without internet.
+
+## Links
+- Live App: https://piyush-chandak.github.io/gully-cricket/
+- Creator: Piyush Chandak (https://piyush-chandak.github.io)
